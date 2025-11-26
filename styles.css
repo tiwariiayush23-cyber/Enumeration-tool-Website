@@ -1,0 +1,201 @@
+/* Global Reset and Variables */
+:root {
+    --primary-color: #007BFF;
+    --secondary-color: #343A40;
+    --background-color: #F8F9FA;
+    --text-color: #212529;
+    --terminal-bg: #1E1E1E;
+    --terminal-prompt: #6EE7B7;
+    --terminal-result: #FFFFFF;
+    --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+    scroll-behavior: smooth;
+}
+
+/* Header/Navigation */
+header {
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--primary-color);
+}
+
+/* Sections */
+.hero-section {
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 100px 5%;
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero-section p {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+.content-section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.content-section h2, .cta-section h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: var(--secondary-color);
+}
+
+.cta-section {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 60px 5%;
+    text-align: center;
+}
+
+/* Buttons */
+.cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    border: 2px solid var(--primary-color);
+}
+
+.hero-section .cta-button {
+    background-color: transparent;
+    border-color: white;
+}
+
+.hero-section .cta-button:hover {
+    background-color: white;
+    color: var(--secondary-color);
+}
+
+.download-button {
+    display: inline-block;
+    background-color: white;
+    color: var(--primary-color);
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin: 10px;
+    transition: transform 0.2s;
+}
+
+.download-button:hover {
+    transform: translateY(-2px);
+}
+
+/* Feature Grid */
+.feature-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.feature-card {
+    flex-basis: 30%;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    text-align: left;
+}
+
+.feature-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+/* Terminal Simulation */
+.terminal {
+    background-color: var(--terminal-bg);
+    color: var(--terminal-result);
+    text-align: left;
+    max-width: 700px;
+    margin: 40px auto 0;
+    padding: 20px;
+    border-radius: 8px;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 0.95rem;
+    overflow-x: auto;
+}
+
+.terminal pre {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    margin-bottom: 10px;
+}
+
+.terminal code {
+    color: var(--terminal-prompt);
+}
+
+.terminal #output-text {
+    border-top: 1px dashed rgba(255, 255, 255, 0.1);
+    padding-top: 10px;
+    margin-top: 10px;
+    display: block;
+}
+
+.prompt-text {
+    color: var(--terminal-prompt);
+}
+
+.result-text {
+    color: var(--terminal-result);
+    display: block;
+}
+
+/* Footer */
+footer {
+    background-color: var(--secondary-color);
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9rem;
+}
